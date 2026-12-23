@@ -1,0 +1,15 @@
+node_modules/
+dist/
+.venv/
+__pycache__/
+*.pyc
+backend/data/*.db
+backend/data/*.db-*
+.env
+.DS_Store
+
+backend/data/uploads/
+
+# Not part of the app: personal/reference files in the project folder
+__ BillDesk Payment Gateway __.pdf
+reference.png

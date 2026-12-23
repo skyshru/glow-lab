@@ -1,0 +1,57 @@
+/* Glow Lab design tokens.
+   "sampled" = measured directly from reference.png (average of the region named).
+   "derived" = lightened/darkened from a sampled colour so text and UI controls pass WCAG AA.
+   Run `python scripts/contrast.py` after changing any colour: it checks every text/UI pairing. */
+
+:root {
+  /* ---- Peach / nude (background) ---- */
+  --peach-50: #fcf5ee;   /* derived */
+  --peach-100: #f8ede3;  /* derived */
+  --peach-200: #f1dccb;  /* derived */
+  --peach-500: #e3c0a1;  /* sampled: main background of the photo */
+  --peach-600: #deb58e;  /* sampled: serum pool / warmer shade */
+
+  /* ---- Creamy white (swatches, cards) ---- */
+  --cream-50: #faf8f5;   /* derived: card surface */
+  --cream-100: #f3f2ef;  /* sampled: cream highlight */
+  --cream-200: #e8e4e0;  /* sampled: cream body */
+
+  /* ---- Gold flecks ---- */
+  --gold-300: #ffc162;   /* sampled: brightest fleck (decoration only, never text) */
+  --gold-400: #d69e46;   /* sampled: typical fleck */
+  --gold-text: #7a5513;  /* derived: darkened gold, safe for small text */
+
+  /* ---- Caramel to espresso (shadows, text) ---- */
+  --caramel: #b08563;    /* sampled: glass shadow (decoration only) */
+  --control: #8c6446;    /* sampled: brown shadow, used for control outlines (>=3:1) */
+  --ink: #3b2416;        /* derived from sampled espresso #50321f: main text */
+  --ink-soft: #6b4a35;   /* derived: secondary text */
+
+  /* ---- Feedback ---- */
+  --danger: #a3261f;
+  --success: #1f6b3a;
+  --focus: #3b2416;      /* focus ring */
+
+  /* ---- Charts (all derived from the colours above; validated with scripts/contrast.py and the dataviz validator) ---- */
+  --chart-1: #8c6446;        /* the one series colour: same brown as --control, 4.9:1 on cards */
+  --chart-emphasis: #3b2416; /* the highlighted series / selected mark (= --ink) */
+  --chart-muted: #9d8671;    /* context marks and "everyone else" (>= 3:1 on cards) */
+  --chart-grid: #eadfd4;     /* hairline grid, one step off the card */
+  --chart-ord-1: #cfa47c;    /* ordinal / sequential ramp, light to dark (low to high) */
+  --chart-ord-2: #b5855c;
+  --chart-ord-3: #966642;
+  --chart-ord-4: #734629;
+  --chart-ord-5: #3b2416;
+  --chart-label-dark: #2b1a10;  /* label colour inside the two lightest ramp fills */
+
+  /* ---- Shape and depth ---- */
+  --radius-sm: 0.75rem;
+  --radius-md: 1.25rem;
+  --radius-lg: 1.75rem;
+  --shadow-soft: 0 10px 30px -12px rgb(80 50 31 / 0.25), 0 2px 6px -2px rgb(80 50 31 / 0.08);
+  --shadow-lift: 0 18px 40px -14px rgb(80 50 31 / 0.35), 0 4px 10px -4px rgb(80 50 31 / 0.1);
+
+  /* ---- Type ---- */
+  --font-display: "Cormorant Garamond", Georgia, "Times New Roman", serif;
+  --font-body: "Inter Variable", "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+}
