@@ -55,7 +55,7 @@ export function useRole() {
 /** Browser-tab title for a path, so each screen is announced and findable in history. */
 export function titleFor(pathname) {
   const t = [
-    [/^\/$/, "Home"], [/^\/design/, "Design system"],
+    [/^\/$/, "Home"],
     [/^\/consumer\/test\//, "Product test"], [/^\/consumer\/diary/, "Skin diary"], [/^\/consumer/, "My studies"],
     [/^\/insights\/studies\/new/, "New study"], [/^\/insights\/studies\/\d+\/edit/, "Edit study"], [/^\/insights\/studies/, "Studies"], [/^\/insights/, "Dashboard"],
     [/^\/ai\/formula/, "Glow AI: formula ideas"], [/^\/ai\/ask/, "Glow AI: Ask Glow"], [/^\/ai/, "Glow AI: themes"],

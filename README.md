@@ -14,7 +14,7 @@ formulation-ready insights for R&D scientists. Built for a L'Oréal Paris consum
 | **Scientist** | Reads the Insight Brief and records what the team decided about each formula tweak |
 
 > Status: **all three roles are built**: Consumer experience, Insights Specialist workspace, Scientist view (Insight board, Insight Brief with PDF
-> export, saved Tested / Adopted / Rejected decisions) and the Glow AI layer. Also in place: the design system (`/design`) and the seeded mock database
+> export, saved Tested / Adopted / Rejected decisions) and the Glow AI layer. Also in place: the design system and the seeded mock database
 > (`/api/summary`). **Jump to the [5-minute demo script](#5-minute-demo-script).**
 
 ## Tech stack
@@ -52,7 +52,6 @@ servers. Later runs start in seconds.
 Press **Ctrl+C** to stop both servers.
 
 You should see the "Hello Glow Lab" home page with the three role cards. To check the back end is up, open the health link above.
-Open http://localhost:5173/design to see the design system.
 
 ## Consumer experience
 
@@ -263,7 +262,6 @@ glassy serum droplets and small gold flecks.
 - **Accessibility:** WCAG AA contrast, visible focus rings, keyboard support, 44px+ touch
   targets, and `prefers-reduced-motion` respected. After changing any colour token, run
   `python scripts/contrast.py` (it checks every text/UI pairing and fails if one drops below AA).
-  The `/design` page also shows the live contrast ratios.
 
 ### Previewing mobile layouts
 

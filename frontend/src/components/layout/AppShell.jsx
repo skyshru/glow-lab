@@ -108,8 +108,7 @@ export default function AppShell() {
       </main>
       {!focusMode && <footer className="mx-auto max-w-6xl px-5 pb-8 text-sm text-ink-soft">
         <p>
-          Glow Lab is a prototype. Every consumer and review is fictional.{" "}
-          <Link to="/design" className="inline-flex min-h-[44px] items-center font-medium text-ink underline underline-offset-4">Design system</Link>
+          Glow Lab is a prototype. Every consumer and review is fictional.
         </p>
       </footer>}
     </>

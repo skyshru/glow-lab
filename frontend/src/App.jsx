@@ -3,7 +3,6 @@ import { Backdrop } from "./components/ui";
 import AppShell from "./components/layout/AppShell.jsx";
 import Home from "./pages/Home.jsx";
 import NotFound from "./pages/NotFound.jsx";
-import Design from "./pages/Design.jsx";
 import ConsumerSession from "./components/consumer/ConsumerSession.jsx";
 import ConsumerHome from "./pages/consumer/ConsumerHome.jsx";
 import Diary from "./pages/consumer/Diary.jsx";
@@ -26,7 +25,6 @@ export default function App() {
       <Routes>
         <Route element={<AppShell />}>
           <Route path="/" element={<Home />} />
-          <Route path="/design" element={<Design />} />
           <Route path="/insights" element={<InsightsLayout />}>
             <Route index element={<Dashboard />} />
             <Route path="studies" element={<StudiesList />} />
